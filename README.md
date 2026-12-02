@@ -9,8 +9,7 @@ Create a browser bookmark for each tool you want to use. Open its file below and
 | Tool | Where to run it | What it does |
 | --- | --- | --- |
 | [Add IPv4 address](bookmarklets/add-ipv4-address.js) | Institutional account, IP access tab | Prompts for an address, fills its four parts and immediately submits the save action. Check the account and address before confirming the prompt. |
-| [Select subscriptions](bookmarklets/select-subscriptions.js) | Subscription selection form | Checks matching subscription boxes on the current page and expands their details. |
-| [Set subscription dates](bookmarklets/set-subscription-dates.js) | Subscription selection form | Sets the expiry and grace end date on every matching field. Edit the default `01/01/2100` in the bookmark first if needed. Review the form and click **Save Changes**. Requires the page’s jQuery. |
+| [Select subscriptions and optionally set dates](bookmarklets/select-subscriptions-and-set-dates.js) | Subscription selection form | Leave the prompt blank and click **OK** to select all subscriptions on this page for a separate action such as expiry. Enter a US date in **MM/DD/YYYY** format (e.g. **06/30/2026**) to also fill the expiry and grace end dates. Date entry requires the page’s jQuery. **Cancel** exits before selection. Review the form and click **Save Changes** when ready. |
 | [Export subscriptions](bookmarklets/export-subscriptions.js) | First page of an institution’s subscription list | Downloads product group titles and vendor product codes as CSV, following the Next control. Apply the desired filters first. |
 | [Export institutions](bookmarklets/export-institutions.js) | First page of institutional search results | Downloads institution names, SiteManager IDs, administrators and vendor IDs as CSV, following the Next control. |
 
